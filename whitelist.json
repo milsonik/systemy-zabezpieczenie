@@ -1,26 +1,26 @@
 {
 	"ALKOMATZAAWANSOWANY": {
 		"OSOBY": [
-			11128699492,
+			11128699492
 		],
 		"PLACE": [
-			95661014089770,
+			95661014089770
 		]
 	},
 	"SYSTEMLEGITMYACJIPOLICJA": {
 		"OSOBY": [
-			2926653343,
+			2926653343
 		],
 		"PLACE": [
-			222,
+			222
 		]
 	},
 	"OSP-5": {
 		"OSOBY": [
-			4899121510,
+			4899121510
 		],
 		"PLACE": [
-			222,
+			222
 		]
 	},
 	"MOTOR-P": {
@@ -42,12 +42,148 @@
 			9988555
 		]
 	},
-		"KPP-Pszczynie": {
+	"KPP-Pszczynie": {
 		"OSOBY": [
 			8140654170
 		],
 		"PLACE": [
 			9988555
+		]
+	},
+	"Komisariat Policji-15": {
+		"OSOBY": [
+			2988475553
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"X": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XXX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XXXX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XXXXX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XXXXXX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XXXXXXX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"XXXXXXXX": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"Y": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YYY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YYYY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YYYYY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YYYYYY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YYYYYYY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
+		]
+	},
+	"YYYYYYYY": {
+		"OSOBY": [
+			0
+		],
+		"PLACE": [
+			0
 		]
 	}
 }
